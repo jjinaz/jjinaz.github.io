@@ -18,7 +18,7 @@ export const Intro = () => {
     animationLoop: true,
     animationSpeed: 20,
     font: doom,
-    text: ['JUSTIN JIN', '@jjin43'],
+    text: ['JUSTIN JIN', '@jjinaz'],
   }) as React.RefObject<HTMLPreElement | null>;
 
   return (

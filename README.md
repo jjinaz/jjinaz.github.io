@@ -1,12 +1,12 @@
-# [jjin43.github.io](https://jjin43.github.io/)
+# [jjinaz.github.io](https://jjinaz.github.io/)
 
 Personal Website - Justin Jin / jjin43
 
 ## Data Location
 
-```\lib\site-config.ts``` - personal site information (title, keywords, etc).  
-```\lib\data.ts``` - data entries for components.  
-```\public\files\resume.pdf``` - downloadable resume.  
+`\lib\site-config.ts` - personal site information (title, keywords, etc).  
+`\lib\data.ts` - data entries for components.  
+`\public\files\resume.pdf` - downloadable resume.
 
 ## Installation
 
@@ -36,7 +36,7 @@ and view page at <http://localhost:3000>.
 Finally, deploy to github pages with:
 
 ```bash
-npm run deploy  
+npm run deploy
 ## verify that /out exists in root dir after build step
 ```
 
